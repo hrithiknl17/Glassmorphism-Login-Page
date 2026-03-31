@@ -2,7 +2,7 @@
 
 A beautiful, modern login page built with HTML and CSS featuring glassmorphism design principles.
 
-![Login Page Screenshot](screenshot.png)
+![Login Page Screenshot](demo.png)
 
 ## ? Features
 
